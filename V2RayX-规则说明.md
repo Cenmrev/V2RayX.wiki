@@ -1,1 +1,0 @@
-![logic](https://raw.githubusercontent.com/Cenmrev/V2RayX/master/logic.png)
